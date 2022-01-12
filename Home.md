@@ -23,4 +23,4 @@ this class has 3 properties. the first one is src. the second one is dest. the l
 
 
 ##video
-![](https://github.com/yoyo150696/Ex4/issues/1#issue-1100739026)
+![](https://im3.ezgif.com/tmp/ezgif-3-160954bcd4.gif)
