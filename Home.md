@@ -21,4 +21,8 @@ this class has 3 properties. the first one is ID. the second one is pos. the las
 ### edges
 this class has 3 properties. the first one is src. the second one is dest. the last one is w that represent the weight of the edge.
 
-<video src='https://www.youtube.com/watch?v=wNQ98UlFVhY' width=180/>
+<a href="https://youtu.be/5xwHkLPgvtQ" title="Music Caster Video Demo">
+  <p align="center">
+    <img width="75%" src="https://www.youtube.com/watch?v=wNQ98UlFVhY" alt="Music Caster Video Demo Thumbnail"/>
+  </p>
+</a>
